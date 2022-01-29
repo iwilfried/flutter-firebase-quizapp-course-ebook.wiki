@@ -22,6 +22,10 @@ Tools • Dart 2.15.1
 PS C:\Users\User\Documents\Development\flutter>
 
 
+run flutter version to make sure your installation was successful. For the remainder of the setup run flutter doctor to have the CLI tell us exactly what we need. and what is not yet installed. If you install Android Studio, you can use the AVD Manager to connect an emulator. If you have the necessary options installed you can configure your VS code IDE. 
+Extensions are:
+Flutter
+
 
 
 
