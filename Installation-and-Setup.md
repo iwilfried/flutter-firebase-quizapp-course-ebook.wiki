@@ -11,6 +11,18 @@ https://docs.flutter.dev/get-started/install
 flutter_windows_2.8.1-stable.zip
 Download it anywhere you like and extract it to somewhere that is not in the program files directory. On my system I have it extracted to c:\src directory. It contains a bunch of files. The important one here is the flutter console bring up a terminal session running in flutter SDK. You are managing a flutter project, you use the command line all the time.
 
+Add the flutter bin directory to your path of the environment variable and have it available everywhere.
+I'm using the integrated terminal in VS code along with windows powershell
+
+PS C:\Users\User\Documents\Development\flutter> flutter --version
+Flutter 2.8.1 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 77d935af4d (6 weeks ago) • 2021-12-16 08:37:33 -0800
+Engine • revision 890a5fca2e
+Tools • Dart 2.15.1
+PS C:\Users\User\Documents\Development\flutter>
+
+
+
 
 
 
