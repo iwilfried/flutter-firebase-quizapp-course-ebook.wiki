@@ -1,3 +1,7 @@
+## How to be successful in this course  
+
+
+
 Code
 QuizApp Source Code
 Quiz Questions Repo
