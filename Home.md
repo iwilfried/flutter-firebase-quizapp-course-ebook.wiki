@@ -16,17 +16,17 @@ A flashcard was chosen because it provides a moderate amount of complexity with 
 
 ![Sreens](https://res.cloudinary.com/iicamp/image/upload/v1643403592/flutter_x05lka.png)  
 
-🕊️ What will I Learn?
-👨‍🎤 Build a complete Flutter app with Firebase
-🐣 Master the most common Flutter UI widgets
-🔏 User Authentication (Apple, Google, Anonymous)
-⚒️ State Management with Provider
-🔥 Model relational Firestore data
-🎭 Animation for real-time data streams
-⚓ Organize large Flutter projects
-🤖 Convert Firestore data to Dart Classes with JSON Serializable
-🦺 Null safety
-🚀 Deploy to the Apple App Store and Google Play
+🕊️ What will I Learn?  
+👨‍🎤 Build a complete Flutter app with Firebase  
+🐣 Master the most common Flutter UI widgets  
+🔏 User Authentication (Apple, Google, Anonymous)  
+⚒️ State Management with Provider  
+🔥 Model relational Firestore data  
+🎭 Animation for real-time data streams  
+⚓ Organize large Flutter projects  
+🤖 Convert Firestore data to Dart Classes with JSON Serializable  
+🦺 Null safety  
+🚀 Deploy to the Apple App Store and Google Play  
 🤔 Is this Course Right for Me?  
 
 This course is intermediate level and designed to help you become a productive full-stack Flutter app developer. It assumes you have some basic knowledge of programming, ideally in a language similar to JavaScript, C#, or Java. It is fast-paced and similar to my style on YouTube, but far more in-depth and comprehensive.
